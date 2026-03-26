@@ -1,0 +1,29 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+    color: #1f2937;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #0f172a, #2563eb) !important;
+}
+
+.profile-photo {
+    max-width: 320px;
+    border-radius: 24px;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+}
+
+.list-group-item {
+    border-left: 0;
+    border-right: 0;
+}
+
+h1,
+h2 {
+    letter-spacing: -0.5px;
+}
